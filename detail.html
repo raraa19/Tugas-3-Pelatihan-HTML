@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Produk</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-50">
+
+<!-- NAVBAR -->
+<header class="bg-white shadow-md sticky top-0 z-50">
+    <nav class="container mx-auto px-5 py-4 flex justify-between items-center">
+        <div class="text-2xl font-bold bg-gradient-to-r from-green-500 to-yellow-400 text-transparent bg-clip-text">
+            TokoHijau
+        </div>
+        <ul class="hidden md:flex gap-8">
+            <li><a href="index.html" class="hover:text-green-600">Home</a></li>
+            <li><a href="products.html" class="hover:text-green-600">Produk</a></li>
+            <li><a href="cart.html" class="hover:text-green-600">Keranjang</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- DETAIL -->
+<section class="container mx-auto px-5 py-16 grid grid-cols-1 md:grid-cols-2 gap-10">
+
+    <img src="https://via.placeholder.com/500" class="rounded-xl shadow">
+
+    <div>
+        <h1 class="text-3xl font-bold mb-3">Nama Produk</h1>
+        <p class="text-green-600 text-2xl font-bold mb-5">Rp 120.000</p>
+
+        <p class="text-gray-600 mb-6">
+            Deskripsi lengkap produk yang menjelaskan kualitas, fitur, dan manfaatnya.
+        </p>
+
+        <a href="cart.html" class="bg-green-500 text-white px-8 py-3 rounded-lg shadow hover:bg-green-600 inline-flex items-center gap-2">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor"
+                 viewBox="0 0 24 24">
+                <path stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                      d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13l-1.293 2.293a1 1 0 00.707 1.707H19m-12 0a1 1 0 110 2 1 1 0 010-2zm12 0a1 1 0 110 2 1 1 0 010-2z"/>
+            </svg>
+            Masukkan Keranjang
+        </a>
+    </div>
+
+</section>
+
+<!-- RELATED PRODUCTS -->
+<section class="container mx-auto px-5 pb-20">
+    <h2 class="text-2xl font-bold mb-6">Produk Terkait</h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-white p-5 shadow rounded-xl">
+            <img src="https://via.placeholder.com/300" class="rounded-lg mb-3">
+            <h3 class="font-bold">Produk X</h3>
+            <p class="text-green-600 font-semibold">Rp 99.000</p>
+        </div>
+
+        <div class="bg-white p-5 shadow rounded-xl">
+            <img src="https://via.placeholder.com/300" class="rounded-lg mb-3">
+            <h3 class="font-bold">Produk Y</h3>
+            <p class="text-green-600 font-semibold">Rp 79.000</p>
+        </div>
+
+        <div class="bg-white p-5 shadow rounded-xl">
+            <img src="https://via.placeholder.com/300" class="rounded-lg mb-3">
+            <h3 class="font-bold">Produk Z</h3>
+            <p class="text-green-600 font-semibold">Rp 59.000</p>
+        </div>
+    </div>
+    <!-- FOOTER -->
+    <footer class="py-120 text-white text-center">
+        <div class="lux py-6 rounded-xl w-3/ mx-auto">
+            <p class="font-semibold text-lg">🌸 Sinar Pink Luxury Boutique © 2025</p>
+            <p class="text-pink-100">Fashion Muslimah Elegant</p>
+        </div>
+    </footer>
+</section>
+
